@@ -3,6 +3,10 @@ package com.demo;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
 
 public class Demo {
 	public static void main(String[] args) {
@@ -11,6 +15,53 @@ public class Demo {
 		s1.setId(5);
 		s1.setName("JayShreeRam");
 		s1.setMarks(100.00f);
+		
+		Student s2=new Student();
+		s2.setId(6);
+		s2.setName("ShreeRam");
+		s2.setMarks(100.10f);
+
+		Student s3=new Student();
+		s3.setId(7);
+		s3.setName("SitaRam");
+		s3.setMarks(100.09f);
+		
+		Student s4=new Student();
+		s4.setId(8);
+		s4.setName("RadhaKrushna");
+		s4.setMarks(100.10f);
+		
+		Student s5=new Student();
+		s5.setId(9);
+		s5.setName("HanumanDada");
+		s5.setMarks(100.11f);
+		
+		Student s6=new Student();
+		s6.setId(10);
+		s6.setName("ShreeGanesha");
+		s6.setMarks(100.11f);
+		
+		
+		ArrayList<Student> students=new ArrayList<Student>();
+		
+		students.add(s1);
+		students.add(s2);
+		students.add(s3);
+		students.add(s4);
+		students.add(s5);
+		students.add(s6);
+		
+		// List<Student> student=Arrays.asList(s1,s2,s3,s4,s5,s6);
+		
+		
+		
+		
+//Iterator<Student>itr=students.iterator();		)
+//	while(itr.hasNext()) {
+//		System.out.println(itr.next());
+//		
+//	}
+		
 		
 		int id = 1;
 		String name="ShreeRam";
@@ -37,11 +88,17 @@ Statement statement = con.createStatement();
 //		statement.execute("insert into employee values(3,'Bharat',99.8)");
 //		statement.execute("insert into employee values(4,'Shatrughan',99.7)");
 		
-		statement.execute("insert into student values('"+id+"','"+name+"','"+marks+"')");
-		statement.execute("insert into student values('"+s1.getId()+"','"+s1.getName()+"','"+s1.getMarks()+"')");
+		//statement.execute("insert into student values('"+id+"','"+name+"','"+marks+"')");
+		//statement.execute("insert into student values('"+s1.getId()+"','"+s1.getName()+"','"+s1.getMarks()+"')");
 
-		System.out.println("Insert Data");
-		 
+//		for(Student s:students) {
+//			statement.execute("insert into student values('"+s.getId()+"','"+s.getName()+"','"+s.getMarks()+"')");
+//		}
+//		
+//		System.out.println("Insert Data");
+		
+		statement.execute("update student set name='ShreeRamBhaktHanuDA' where id=9");
+		 System.out.println("Updated");
 		}catch(Exception e ) {
 			e.printStackTrace();	
 			}
