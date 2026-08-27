@@ -101,12 +101,20 @@ Statement statement = con.createStatement();
 		//statement.execute("update student set name='ShreeRamBhaktHanuDA' where id=9");)
 		 //System.out.println("Updated");
 
-   		statement.execute("delete from student where id=1");
-   		statement.execute("delete from student where id=2");
-   		statement.execute("delete from student where id=3");
-   		statement.execute("delete from student where id=4");
-   		statement.execute("delete from student where id=5");
-   		System.out.println("Delete Success Full");
+//	statement.execute("delete from student where id=1");
+//   		statement.execute("delete from student where id=2");
+//   		statement.execute("delete from student where id=3");
+//   		statement.execute("delete from student where id=4");
+//   		statement.execute("delete from student where id=5");
+//   		System.out.println("Delete Success Full");
+
+//  		statement.execute("insert into student values(1,'ShreeRam',100.10)");
+// 	     	statement.execute("insert into student values(2,'HanumanDada',100.11)");
+//  		statement.execute("insert into student values(3,'Shtrughan',99.9)");
+//		    statement.execute("insert into student values(4,'Lakshman',100.9)");
+//   		statement.execute("insert into student values(5,'Bharat',100.9)");
+   		
+   		System.out.println("Data Inserted");
    		
 		}catch(Exception e ) {
 			e.printStackTrace();	
