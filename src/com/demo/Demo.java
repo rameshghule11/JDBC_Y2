@@ -2,6 +2,7 @@ package com.demo;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
+import java.sql.ResultSet;
 import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -63,9 +64,9 @@ public class Demo {
 //	}
 		
 		
-		int id = 1;
-		String name="ShreeRam";
-		 float marks =100;
+//		int id = 1;
+//		String name="ShreeRam";
+//		 float marks =100;
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/17augast","root","root");
@@ -114,8 +115,19 @@ Statement statement = con.createStatement();
 //		    statement.execute("insert into student values(4,'Lakshman',100.9)");
 //   		statement.execute("insert into student values(5,'Bharat',100.9)");
    		
-   		System.out.println("Data Inserted");
+   		// System.out.println("Data Inserted");
    		
+
+ResultSet rs=statement.executeQuery("select * from student ");
+while(rs.next()) {
+	int id=rs.getInt("id");
+    String name=rs.getString("name");
+	float marks=rs.getFloat("marks");
+	
+	System.out.println(id); System.out.println(name) ;System.out.println(marks);
+	
+	System.out.println("--------------------------------------------------------");
+}
 		}catch(Exception e ) {
 			e.printStackTrace();	
 			}
