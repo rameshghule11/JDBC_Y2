@@ -96,9 +96,18 @@ Statement statement = con.createStatement();
 //		}
 //		
 //		System.out.println("Insert Data");
+         // statement.execute("update student set name='ShreeGaneshaa'where id =10");
 		
-		statement.execute("update student set name='ShreeRamBhaktHanuDA' where id=9");
-		 System.out.println("Updated");
+		//statement.execute("update student set name='ShreeRamBhaktHanuDA' where id=9");)
+		 //System.out.println("Updated");
+
+   		statement.execute("delete from student where id=1");
+   		statement.execute("delete from student where id=2");
+   		statement.execute("delete from student where id=3");
+   		statement.execute("delete from student where id=4");
+   		statement.execute("delete from student where id=5");
+   		System.out.println("Delete Success Full");
+   		
 		}catch(Exception e ) {
 			e.printStackTrace();	
 			}
